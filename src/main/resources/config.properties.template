@@ -1,0 +1,7 @@
+# RENAME this file to 'config.properties' and fill in your details.
+
+# Option 1: For a LOCAL MongoDB instance
+mongodb.uri=mongodb://localhost:27017
+
+# Option 2: For a MongoDB Atlas cloud instance (REPLACE with your real user/password)
+# mongodb.uri=mongodb+srv://your_user:<YOUR_PASSWORD_HERE>@your_cluster.mongodb.net/

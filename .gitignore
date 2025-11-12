@@ -1,0 +1,12 @@
+
+config.properties
+
+nbproject/private/
+build/
+dist/
+nbbuild/
+.nb-gradle/
+
+*.class
+
+*.log
