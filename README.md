@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="src/main/resources/images/Banner.webp" alt="Visita Banner" width="100%">
+  <img src="src/main/resources/images/banner.webp" alt="Visita Banner" width="100%">
 </div>
 <br />
 <div align="center">
