@@ -132,7 +132,7 @@
             transition: all 0.3s ease;
         }
 
-        .btn img {
+        .btn svg {
             height: 25px;
             width: 25px;
         }
@@ -219,7 +219,7 @@
             border-color: var(--primary-color);
         }
 
-        .feature-card img {
+        .feature-card svg {
             width: 40px;
             height: 40px;
             margin-bottom: 1rem;
@@ -299,14 +299,23 @@
             transform: scale(1.1);
         }
 
-        .tech-logo img {
+        .tech-logo svg {
             width: 48px;
             height: 48px;
             filter: grayscale(100%) brightness(1.5);
             transition: filter 0.3s ease;
+            fill: currentColor;
         }
 
-        .tech-logo:hover img {
+        .tech-logo svg[aria-label="Apache Maven Logo"] {
+            color: #e97826;
+        }
+
+        .tech-logo svg[aria-label="MongoDB Logo"] {
+            color: #48a547;
+        }
+
+        .tech-logo:hover svg {
             filter: grayscale(0%) brightness(1);
         }
 
@@ -424,7 +433,9 @@
                 <!-- IMPORTANT: Replace with the path to your GitHub icon -->
                 <a href="https://github.com/MercadoSY/visita" class="btn btn-primary" target="_blank"
                     rel="noopener noreferrer">
-                    <img src="https://www.svgrepo.com/show/512317/github-142.svg" alt="GitHub Icon">
+                    <svg aria-hidden="true">
+                        <use href="web/sprite.svg#github-142"></use>
+                    </svg>
                     View on GitHub
                 </a>
                 <a href="#demo" class="btn btn-secondary">Watch Demo</a>
@@ -441,20 +452,23 @@
                 <p class="section-subtitle"></p>
                 <div class="features-grid">
                     <div class="feature-card">
-                        <!-- IMPORTANT: Replace with the path to your icon -->
-                        <img src="https://www.svgrepo.com/show/450549/in.svg" alt="Time-In Icon">
+                        <svg aria-hidden="true">
+                            <use href="web/sprite.svg#in"></use>
+                        </svg>
                         <h3>Time-In</h3>
                         <p>Visitors can easily enter their details like name, address, and purpose to check in.</p>
                     </div>
                     <div class="feature-card">
-                        <!-- IMPORTANT: Replace with the path to your icon -->
-                        <img src="https://www.svgrepo.com/show/450544/out.svg" alt="Quick Time-Out Icon">
+                        <svg aria-hidden="true">
+                            <use href="web/sprite.svg#out"></use>
+                        </svg>
                         <h3>Time-Out</h3>
                         <p>A simplified and fast time-out process requiring only the visitor's name to check out.</p>
                     </div>
                     <div class="feature-card">
-                        <!-- IMPORTANT: Replace with the path to your icon -->
-                        <img src="https://www.svgrepo.com/show/450567/forbid.svg" alt="Log Auditing Icon">
+                        <svg aria-hidden="true">
+                            <use href="web/sprite.svg#forbid"></use>
+                        </svg>
                         <h3>Log Auditing</h3>
                         <p>Administrators have the ability to view visitor logs for any specific day.</p>
                     </div>
@@ -501,19 +515,27 @@
                 <div class="tech-stack-logos">
                     <!-- IMPORTANT: Replace placeholders with paths to your tech icons -->
                     <div class="tech-logo">
-                        <img src="https://www.svgrepo.com/show/452234/java.svg" alt="Java Logo">
+                        <svg aria-label="Java Logo">
+                            <use href="web/sprite.svg#java"></use>
+                        </svg>
                         <span>Java 11+</span>
                     </div>
                     <div class="tech-logo">
-                        <img src="https://www.svgrepo.com/show/373829/maven.svg" alt="Apache Maven Logo">
+                        <svg aria-label="Apache Maven Logo">
+                            <use href="web/sprite.svg#maven"></use>
+                        </svg>
                         <span>Apache Maven</span>
                     </div>
                     <div class="tech-logo">
-                        <img src="https://www.svgrepo.com/show/373845/mongo.svg" alt="MongoDB Logo">
+                        <svg aria-label="MongoDB Logo">
+                            <use href="web/sprite.svg#mongo"></use>
+                        </svg>
                         <span>MongoDB</span>
                     </div>
                     <div class="tech-logo">
-                        <img src="https://www.svgrepo.com/show/492608/design.svg" alt="Java Swing Logo">
+                        <svg aria-label="Java Swing Logo">
+                            <use href="web/sprite.svg#design"></use>
+                        </svg>
                         <span>Java Swing</span>
                     </div>
                 </div>
